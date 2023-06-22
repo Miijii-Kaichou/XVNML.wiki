@@ -6,9 +6,6 @@ This wiki will be split into 3 main parts: XVNML, using the XVNMLUtility namespa
 
 To quickly navigate, you can go to each part by clicking on the following hyperlinks:
 
-- [Fundamental XVNML Concepts](https://github.com/Miijii-Kaichou/XVNML/wiki/Fundamental_XVNML_Concepts/Introduction)
-- [The XVNMLUtility Namespace](https://github.com/Miijii-Kaichou/XVNML/wiki/Fundamental_XVNML_Concepts/Introduction)
-- [XVNML API Documentation](https://github.com/Miijii-Kaichou/XVNML/wiki/Fundamental_XVNML_Concepts/Introduction)
-
-***
-
+- [Fundamental XVNML Concepts](https://github.com/Miijii-Kaichou/XVNML/wiki/Fundamental-XVNML-Concepts)
+- [The XVNMLUtility Namespace](https://github.com/Miijii-Kaichou/XVNML/wiki/The-XVNML-Binary)
+- [XVNML API Documentation](https://github.com/Miijii-Kaichou/XVNML/wiki/XVNML-API-Documentation)
