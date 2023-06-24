@@ -71,3 +71,6 @@
 ## set_cast_motion_duration
 ## cast_enters_from
 ## react
+## use_text_motion
+## expression
+## voice
