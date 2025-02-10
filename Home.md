@@ -1,7 +1,5 @@
-# XVNML / XVNML SCLA WIKI #
+# XVNML / XVNML SCLA WIKI (Version 1.03f1) #
 ## User Guide and Technical Documentation: GitHub Edition ##
-
-## Version 1.03f1 ##
 
 ***
 
@@ -14,6 +12,8 @@
 |2024-06-23|1.01f2|Revision/Corrections|MJ|
 |2024-06-25|1.02|Official Documentation w/ More Examples|MJ\
 |2025-02-09|1.03f1|Revisions/Corrections|MJ\
+
+***
 
 ### Great Hyperlinks ###
 
