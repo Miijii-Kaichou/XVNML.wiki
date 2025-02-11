@@ -12,3 +12,4 @@
 |2024-06-23|1.01f2|Revision/Corrections|MJ|
 |2024-06-25|1.02|Official Documentation w/ More Examples|MJ|
 |2025-02-09|1.03f1|Revisions/Corrections|MJ|
+|2025-02-10|1.04|Official Documentation w/ More Examples|MJ|
